@@ -1,0 +1,6 @@
+{
+  "name": "감일하남교회",
+  "description": "하나님을 기쁘시게, 사람을 행복하게 하는 건강한 감일하남교회 공식 홈페이지입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
